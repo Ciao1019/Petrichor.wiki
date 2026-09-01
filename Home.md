@@ -17,7 +17,7 @@
 | 目标 | 推荐入口 |
 | :--- | :--- |
 | 安装、升级或本地开发 | [项目 README](https://github.com/Ciao1019/Petrichor#readme) |
-| 看懂知识如何进入问答 | [[Agentic RAG|Agentic-RAG]] |
+| 看懂知识如何进入问答 | [Agentic RAG](Agentic-RAG) |
 | 配置 Chat / Embedding 模型 | [AI 模型配置](https://github.com/Ciao1019/Petrichor/blob/master/docs/ai-model-setup.md) |
 | 部署并维护生产环境 | [运维手册](https://github.com/Ciao1019/Petrichor/blob/master/docs/operations.md) |
 | 接入 Claude Code / Codex / Cursor | [外部客户端接入](https://github.com/Ciao1019/Petrichor/blob/master/docs/agent/clients.md) |
