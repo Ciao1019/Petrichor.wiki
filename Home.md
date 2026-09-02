@@ -1,3 +1,5 @@
+![Petrichor Wiki](./assets/covers/wiki-home.png)
+
 # Petrichor Wiki
 
 > [!TIP]

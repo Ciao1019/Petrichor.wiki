@@ -1,5 +1,7 @@
 <!-- 本页发布源同步自仓库 docs/agent/rag.md；修改算法说明时请同步更新两处。 -->
 
+![Agentic RAG 全流程](./assets/covers/wiki-agentic-rag.png)
+
 # Petrichor Agentic RAG：从 Markdown 到可追溯回答
 
 Petrichor 的 RAG 不是“切片后做一次向量 Top-K”。它同时保留原文分片、用户问法、产品内
